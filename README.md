@@ -2,6 +2,11 @@
 
 Lightweight Python utility to verify the sha256 hash of a file
 
+Running a checksum on a Linux distribution ISO isn't difficult,
+but it's not something anyone wants to do.
+This script automates the checksum process to where you only
+need your filename and the sha256 hash value from the developer.
+
 ## Usage
 
 ```bash
